@@ -121,14 +121,18 @@
 
 /* Section styling */
 section {
-  padding: 120px 24px;
-  min-height: 90vh;
+  padding: 76px 24px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   box-sizing: border-box;
   scroll-margin-top: 80px;
+}
+
+.hero {
+  min-height: 88vh;
+  padding-top: 110px;
 }
 
 .section-container {
@@ -141,7 +145,7 @@ section {
 .section-title {
   font-size: 38px;
   font-weight: 850;
-  margin-bottom: 50px;
+  margin-bottom: 36px;
   position: relative;
   display: inline-block;
   color: var(--text-h);
@@ -171,16 +175,16 @@ section:hover .section-title::after {
   left: 0;
   width: 100%;
   z-index: 1000;
-  background: rgba(250, 249, 246, 0.75);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: rgba(250, 249, 246, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @media (prefers-color-scheme: dark) {
   .navbar {
-    background: rgba(9, 10, 15, 0.75);
+    background: rgba(9, 10, 15, 0.95);
   }
 }
 
@@ -575,6 +579,7 @@ section:hover .section-title::after {
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: start;
   gap: 28px;
   width: 100%;
 }
@@ -1056,7 +1061,12 @@ section:hover .section-title::after {
 /* Responsive configurations */
 @media (max-width: 768px) {
   section {
-    padding: 90px 16px;
+    padding: 64px 16px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 100px;
   }
   
   .hero-wrapper {

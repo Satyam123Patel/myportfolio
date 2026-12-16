@@ -7,7 +7,7 @@ const skillCategories = [
   },
   {
     title: 'Backend',
-    skills: ['Spring Boot', 'Hibernate', 'JDBC', 'Express.js', 'Node.js']
+    skills: ['Spring Boot', 'Spring Security', 'Hibernate', 'JDBC', 'REST APIs', 'JWT', 'Express.js', 'Node.js']
   },
   {
     title: 'Frontend',

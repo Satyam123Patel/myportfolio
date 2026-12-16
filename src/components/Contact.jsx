@@ -2,11 +2,15 @@ import { useEffect, useRef, useState } from 'react'
 
 const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xqpeqooa'
 
+const EMAIL_REGEX = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9-]{2,}(\.[a-zA-Z0-9-]+)*\.[a-zA-Z]{2,}$/
+const DUMMY_EMAILS = new Set(['test@test.com', 'example@example.com', 'fake@fake.com', 'admin@admin.com'])
+
 export default function Contact({ id, onSectionChange }) {
   const sectionRef = useRef(null)
   const [formData, setFormData] = useState({ name: '', email: '', message: '' })
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitStatus, setSubmitStatus] = useState(null)
+  const [validationError, setValidationError] = useState('')
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -32,12 +36,31 @@ export default function Contact({ id, onSectionChange }) {
   const handleChange = (e) => {
     const { name, value } = e.target
     setFormData((prev) => ({ ...prev, [name]: value }))
+    if (validationError) setValidationError('')
   }
 
   const handleSubmit = async (e) => {
     e.preventDefault()
-    if (!formData.name || !formData.email || !formData.message) return
+    const trimmedName = formData.name.trim()
+    const trimmedEmail = formData.email.trim()
+    const trimmedMessage = formData.message.trim()
 
+    if (trimmedName.length < 2) {
+      setValidationError('Please enter your name (at least 2 characters).')
+      return
+    }
+
+    if (!EMAIL_REGEX.test(trimmedEmail) || trimmedEmail.includes('..') || DUMMY_EMAILS.has(trimmedEmail.toLowerCase())) {
+      setValidationError('Please enter a valid email address (for example, name@example.com).')
+      return
+    }
+
+    if (trimmedMessage.length < 10) {
+      setValidationError('Please enter a message of at least 10 characters.')
+      return
+    }
+
+    setValidationError('')
     setIsSubmitting(true)
     setSubmitStatus(null)
 
@@ -49,10 +72,10 @@ export default function Contact({ id, onSectionChange }) {
           Accept: 'application/json'
         },
         body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          message: formData.message,
-          _subject: `New Portfolio Message from ${formData.name}`
+          name: trimmedName,
+          email: trimmedEmail,
+          message: trimmedMessage,
+          _subject: `New Portfolio Message from ${trimmedName}`
         })
       })
 
@@ -110,7 +133,21 @@ export default function Contact({ id, onSectionChange }) {
             </div>
           </div>
           <div>
-            <form onSubmit={handleSubmit} className="contact-form">
+            <form onSubmit={handleSubmit} className="contact-form" noValidate>
+              {validationError && (
+                <div style={{
+                  background: 'rgba(239, 68, 68, 0.1)',
+                  border: '1px solid rgba(239, 68, 68, 0.4)',
+                  padding: '12px 16px',
+                  borderRadius: '12px',
+                  color: 'var(--text-h)',
+                  textAlign: 'center',
+                  fontSize: '14px'
+                }}>
+                  {validationError}
+                </div>
+              )}
+
               {submitStatus === 'success' && (
                 <div style={{
                   background: 'var(--accent-bg)',

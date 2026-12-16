@@ -39,8 +39,8 @@ export default function About({ id, onSectionChange }) {
             </p>
             <p>
               My technical expertise spans Core & Advanced Java, Spring Boot, Spring Security, Hibernate, React, and database systems 
-              like MySQL and MongoDB. I hold industry-recognized certifications in AWS Cloud Foundations, 
-              Machine Learning Foundations, and Cisco Networking Academy, demonstrating my commitment to continuous learning.
+              like MySQL and MongoDB. I also hold certifications from AWS Academy and Cisco Networking Academy, 
+              demonstrating my commitment to continuous learning.
             </p>
           </div>
           <div className="about-stats">
