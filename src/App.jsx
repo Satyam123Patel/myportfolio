@@ -10,14 +10,12 @@ import Certifications from './components/Certifications'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Navbar from './components/Navbar'
-import BackgroundClock from './components/BackgroundClock'
 
 function App() {
   const [activeSection, setActiveSection] = useState('hero')
 
   return (
     <div className="app">
-      <BackgroundClock />
       <Navbar activeSection={activeSection} onSectionChange={setActiveSection} />
       <main>
         <Hero id="hero" onSectionChange={setActiveSection} />

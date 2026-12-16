@@ -11,7 +11,7 @@ const educationData = [
     duration: 'Aug 2025 - Feb 2026',
     title: 'Post Graduate Diploma in Advanced Computing (PG-DAC)',
     org: 'C-DAC, Bengaluru',
-    desc: 'A rigorous 6-month postgraduate program specializing in software development. Studied Java, Advanced Java, C++, .NET, OS & SDM, Data Structures & Algorithms (DSA), Web Programming Technologies (React, JavaScript, HTML, CSS, Node.js, Express.js, TypeScript), Database Technologies (MongoDB, MySQL), and Aptitude. Graduated with 62.63%.'
+    desc: 'A rigorous 6-month postgraduate program specializing in software development. Studied Core & Advanced Java, OS & SDM, Data Structures & Algorithms (DSA), Web Programming Technologies (React, HTML, CSS, Node.js, Express.js), Database Technologies (MySQL, MongoDB), and Aptitude. Graduated with 62.63%.'
   },
   {
     duration: '2021 - 2025',
@@ -23,7 +23,7 @@ const educationData = [
     duration: '2020 - 2021',
     title: 'Senior Secondary Education (Class XII - MP Board)',
     org: 'Kids Care Higher Secondary School, Katni',
-    desc: 'Completed secondary high school under the MP Board, scoring 96.0%.'
+    desc: 'Completed senior secondary (Class XII) under MP Board, scoring 96.0%.'
   },
   {
     duration: '2018 - 2019',

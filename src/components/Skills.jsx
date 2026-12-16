@@ -3,19 +3,23 @@ import { useEffect, useRef } from 'react'
 const skillCategories = [
   {
     title: 'Programming & Core Concepts',
-    skills: ['Java', 'C++', 'Object-Oriented Programming (OOP)', 'Data Structures & Algorithms (DSA)', 'MVC Architecture', 'Shell Scripting (Bash)']
+    skills: ['Java', 'Python (basic)', 'Object-Oriented Programming (OOP)', 'Data Structures & Algorithms', 'MVC Architecture', 'Shell Scripting (Bash)']
   },
   {
-    title: 'Web Technologies',
-    skills: ['Spring Boot', 'Hibernate', 'JDBC', 'React', 'Node.js', 'Express.js', 'HTML', 'CSS', 'JavaScript', 'TypeScript']
+    title: 'Backend',
+    skills: ['Spring Boot', 'Hibernate', 'JDBC', 'Express.js', 'Node.js']
   },
   {
-    title: 'Databases & Systems',
-    skills: ['MySQL', 'MongoDB', 'Windows', 'Linux (Ubuntu)', 'Apache Tomcat']
+    title: 'Frontend',
+    skills: ['React', 'HTML', 'CSS']
+  },
+  {
+    title: 'Databases',
+    skills: ['MySQL', 'MongoDB']
   },
   {
     title: 'Tools & Platforms',
-    skills: ['Git & GitHub', 'VS Code', 'Eclipse', 'Maven', 'Postman', 'MySQL Workbench']
+    skills: ['VS Code', 'Eclipse', 'Maven', 'Apache Tomcat', 'Git', 'GitHub', 'Postman', 'MySQL Workbench', 'Windows', 'Linux (Ubuntu)']
   }
 ]
 

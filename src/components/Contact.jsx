@@ -73,12 +73,12 @@ export default function Contact({ id, onSectionChange }) {
   return (
     <section id={id} ref={sectionRef} className="contact">
       <div className="section-container">
-        <h2 className="section-title">Get In Touch</h2>
+        <h2 className="section-title">Get in Touch</h2>
         <div className="contact-wrapper">
           <div className="contact-info">
             <p className="contact-text">
               I'm always open to discussing new projects, backend roles, creative ideas, or opportunities 
-              to contribute. Feel free to reach out directly via email, phone, or LinkedIn!
+              to contribute. Feel free to reach out directly via email or LinkedIn!
             </p>
             <div className="contact-details">
               <div className="contact-item">
@@ -95,17 +95,6 @@ export default function Contact({ id, onSectionChange }) {
                   <p>
                     <a href="mailto:satyampatelkatni2003@gmail.com" className="contact-link">
                       satyampatelkatni2003@gmail.com
-                    </a>
-                  </p>
-                </div>
-              </div>
-              <div className="contact-item">
-                <div className="contact-item-icon">📞</div>
-                <div className="contact-item-text">
-                  <h4>Phone</h4>
-                  <p>
-                    <a href="tel:9302601702" className="contact-link">
-                      9302601702
                     </a>
                   </p>
                 </div>

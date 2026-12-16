@@ -3,15 +3,15 @@ import { useEffect, useRef } from 'react'
 const projectsData = [
   {
     title: 'Pet Adoption Management System',
-    desc: 'Developed a comprehensive full-stack web application connecting pet adopters with animal shelters. Implemented an interactive pet catalog, custom adoption applications, and responsive UI components.',
-    tags: ['React', 'Java', 'Spring Boot', 'Hibernate', 'MySQL', 'REST APIs'],
+    desc: 'Developed a full-stack web application connecting pet adopters with animal shelters. Built Spring Boot REST APIs with Spring Security, JWT authentication, and OTP-based email verification, paired with a responsive React frontend featuring an Admin Panel for managing users, pets, approval workflows, and analytics.',
+    tags: ['Java', 'Spring Boot', 'Spring Security', 'JWT', 'Hibernate', 'JDBC', 'MySQL', 'React', 'Node.js'],
     github: 'https://github.com/Satyam123Patel/Pet-Adoption-Management-System',
     demo: 'https://pet-adoption-management-system.vercel.app/'
   },
   {
     title: 'Pneumonet-V2',
-    desc: 'Developed a deep learning Flask web application utilizing Convolutional Neural Networks (CNNs / EfficientNetB0) and TensorFlow to analyze chest X-ray images for automated pneumonia detection. Features real-time image classification, user dashboards, and diagnostic report generation.',
-    tags: ['Python', 'TensorFlow', 'Flask', 'OpenCV', 'Deep Learning', 'PyTorch'],
+    desc: 'Built a 3-class chest X-ray classifier (Normal, Pneumonia, Not X-ray) using transfer learning with EfficientNetB0 and TensorFlow on a Kaggle dataset of 5,863 images. Achieved 94.96% accuracy on a held-out test set of 774 images with 94.4% recall on pneumonia cases, deployed in a Flask web app with user authentication and prediction history.',
+    tags: ['Python', 'TensorFlow', 'EfficientNetB0', 'Flask', 'SQLAlchemy', 'OpenCV', 'scikit-learn'],
     github: 'https://github.com/Satyam123Patel/Pneumonet-V2',
     demo: 'https://huggingface.co/spaces/Satyam-work/Pneumonet-V2'
   }

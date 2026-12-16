@@ -34,8 +34,8 @@ export default function About({ id, onSectionChange }) {
               I am a dedicated Java Full Stack Developer from Katni, Madhya Pradesh, with a strong foundation 
               in backend engineering and software architecture. Currently pursuing my M.Tech in Computer Science 
               and Engineering at Lakshmi Narain College of Technology (LNCT), Bhopal (Jul 2026 - Present). 
-              I completed my B.Tech in Computer Science and Engineering from GGITS Jabalpur in 2025, and previously 
-              completed a Post Graduate Diploma in Advanced Computing (PG-DAC) from C-DAC Bengaluru in 2026.
+              I completed my B.Tech in Computer Science and Engineering from GGITS, Jabalpur in 2025, followed by 
+              a Post Graduate Diploma in Advanced Computing (PG-DAC) from C-DAC Bengaluru in Feb 2026.
             </p>
             <p>
               My technical expertise spans Core & Advanced Java, Spring Boot, Spring Security, Hibernate, React, and database systems 
@@ -49,16 +49,16 @@ export default function About({ id, onSectionChange }) {
               <span className="stat-label">B.Tech CGPA</span>
             </div>
             <div className="stat-card">
-              <span className="stat-num">62.6%</span>
-              <span className="stat-label">PG-DAC Score</span>
+              <span className="stat-num">94.96%</span>
+              <span className="stat-label">Pneumonet-V2 Accuracy</span>
             </div>
             <div className="stat-card">
-              <span className="stat-num">5+</span>
+              <span className="stat-num">5</span>
               <span className="stat-label">Certs Earned</span>
             </div>
             <div className="stat-card">
-              <span className="stat-num">5+</span>
-              <span className="stat-label">Core Technologies</span>
+              <span className="stat-num">2</span>
+              <span className="stat-label">Full-Stack Projects</span>
             </div>
           </div>
         </div>

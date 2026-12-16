@@ -725,6 +725,7 @@ section:hover .section-title::after {
 .project-link .icon {
   width: 18px;
   height: 18px;
+  fill: currentColor;
   stroke-width: 2;
   transition: transform 0.2s ease;
 }
