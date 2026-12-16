@@ -815,7 +815,8 @@ section:hover .section-title::after {
 .contact-info {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
+  padding-top: 8px;
 }
 
 .contact-text {
