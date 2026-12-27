@@ -32,10 +32,9 @@ export default function About({ id, onSectionChange }) {
           <div className="about-text">
             <p>
               I am a dedicated Java Full Stack Developer from Katni, Madhya Pradesh, with a strong foundation 
-              in backend engineering and software architecture. Currently pursuing my M.Tech in Computer Science 
-              and Engineering at Lakshmi Narain College of Technology (LNCT), Bhopal (Jul 2026 - Present). 
-              I completed my B.Tech in Computer Science and Engineering from GGITS, Jabalpur in 2025, followed by 
-              a Post Graduate Diploma in Advanced Computing (PG-DAC) from C-DAC Bengaluru in Feb 2026.
+              in backend engineering and software architecture. I completed my B.Tech in Computer Science and 
+              Engineering from GGITS, Jabalpur in 2025, followed by a Post Graduate Diploma in Advanced 
+              Computing (PG-DAC) from C-DAC Bengaluru in Feb 2026.
             </p>
             <p>
               My technical expertise spans Core & Advanced Java, Spring Boot, Spring Security, Hibernate, React, and database systems 
